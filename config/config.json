@@ -1,0 +1,16 @@
+{
+  "build": "a4xe-7d9406",
+  "stack": [
+    "lua",
+    "csharp",
+    "python",
+    "javascript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 756,
+  "rev": "ujhw-5df5"
+}
