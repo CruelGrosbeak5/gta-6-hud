@@ -1,0 +1,9 @@
+{
+  "name": "gta",
+  "version": "1.0.5",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "rev": "mjtv-b172"
+}
